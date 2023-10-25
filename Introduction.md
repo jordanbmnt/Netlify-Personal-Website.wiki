@@ -1,11 +1,10 @@
-Welcome to the Plan for my personal Website!
-I recently found out about GitHub wiki so this is me trying to test it out. 
+Welcome to the Plan for my personal Website! I recently discovered the amazing features of GitHub wiki and I decided to give it a try.
 
-My personal website has gone through some changes over the years, but this might just be the biggest one. I plan to convert to React. But I don't know what this will effect. This could possibly break the current Netlify site, but we will see what happens. 
+My personal website has been evolving over the years, but this might be the most radical change yet. I plan to switch to React, a powerful and popular framework for building user interfaces. But I don’t know what challenges this will bring. This could potentially break the current Netlify site, but I’m ready to face any obstacles.
 
 ## Past issues that I faced:
-- GitHub Pages not picking up CSS.
-- Running into issues hosting on GitHub Pages.
+- GitHub Pages not recognizing my CSS files.
+- Encountering difficulties hosting on GitHub Pages.
 
 ## Current look of my Site _(25 October 2023)_:
 

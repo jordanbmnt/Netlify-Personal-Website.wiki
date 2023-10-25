@@ -7,7 +7,7 @@ My personal website has gone through some changes over the years, but this might
 - GitHub Pages not picking up CSS.
 - Running into issues hosting on GitHub Pages.
 
-## Current look of my Site (25 October 2023):
+## Current look of my Site _(25 October 2023)_:
 
 ### Loading Page:
 ![image](https://github.com/jordanbmnt/Netlify-Personal-Website/assets/89685475/c763ef99-006f-4bdb-a883-1538a7a3050f)
